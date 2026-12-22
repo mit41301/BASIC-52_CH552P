@@ -14,7 +14,7 @@ XTALV:	DB	128+8		; DEFAULT CRYSTAL VALUE
 	DB	00H
 	DB	00H
 	DB	00H
-	DB	12H	            ; 12MHz from 11.059200MHz 
+	DB	12H	     ; 12MHz from 11.059200MHz 
 	;
 ```  
 and actual frequency is set to 12MHz by  
