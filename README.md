@@ -9,17 +9,17 @@ The BASIC-52 code for CH55x operates at 24MHz and 19200 baud. But when using CH5
 In the source file XTALV: changed from 11.059200MHz to 12.000000MHz. So the system operates at 12MHz only instead of 24MHz.
 ```
 	;
-XTALV:	DB	128+8		; DEFAULT CRYSTAL VALUE
+XTALV:	DB	128+8	; DEFAULT CRYSTAL VALUE
 	DB	00H
 	DB	00H
 	DB	00H
 	DB	00H
-	DB	12H	     ; 12MHz from 11.059200MHz 
+	DB	12H	    ; 12MHz from 11.059200MHz 
 	;
 ```  
 and actual frequency is set to 12MHz by  
 ```
-	orl	a,#004H		;  Set MASK_SYS_CK_SEL = 110B(24MHz)
+	orl	a,#004H	;  Set MASK_SYS_CK_SEL = 110B(24MHz)
 ```
 
 Similarly the baud rate is reduced to 9600 and there is no code change. 
