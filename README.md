@@ -19,7 +19,7 @@ XTALV:	DB	128+8		; DEFAULT CRYSTAL VALUE
 ```  
 and actual frequency is set to 12MHz by  
 ```
-	orl	a,#004H			;  Set MASK_SYS_CK_SEL = 110B(24MHz)
+	orl	a,#004H		;  Set MASK_SYS_CK_SEL = 110B(24MHz)
 ```
 
 Similarly the baud rate is reduced to 9600 and there is no code change. 
