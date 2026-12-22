@@ -40,4 +40,9 @@ P3.1/TX
 
 Select the 9600 baud and add 5ms character delay and 50ms line delay in Tera Term.  
 
+## I2C and SFR WR/RD  
 
+```
+SDA		bit	P1.6       ;I2C serial data line.
+SCL		bit	P1.5       ;I2C serial clock line.
+```
