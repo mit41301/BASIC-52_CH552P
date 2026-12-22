@@ -30,7 +30,9 @@ The USB-TTL should be capable of 3.3V level since the CH552P operates with 3.3V 
 
 For programming under Windows 11 26H2, WCHISPTOOL is used. Select the chip CH552 from drop down menu. Load the HEX file. Press and HOLD the P3.6 button while powering up the board via USB Type-C connector and release it. Now we can download the HEX file into the FLASH.
 
-After BASIC-52 programmed, connect the USB-TTL 5V to CH552P board 5V. GND to GND. Tx to Rx. Rx to Tx. Make sure the USB-TTL provides 3.3V logic level and NOT 5.0V.
+After BASIC-52 programmed, connect the USB-TTL 5V to CH552P board 5V. GND to GND. Tx to Rx. Rx to Tx. Make sure the USB-TTL provides 3.3V logic level and NOT 5.0V. The jumper should be in 3.3V and not in 5V
+
+<img width="622" height="679" alt="usb-ttl" src="https://github.com/user-attachments/assets/14538250-6559-4284-8444-a40ec3bc91c0" />
 
 Select the 9600 baud and add 5ms character delay and 50ms line delay in Tera Term.  
 
