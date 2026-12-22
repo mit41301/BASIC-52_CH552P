@@ -7,6 +7,20 @@ In the QT-PY CH552 board, the supply voltage to the CH552P is 3.3V only. Due to 
 The BASIC-52 code for CH55x operates at 24MHz and 19200 baud. But when using CH552P chip with 3.3V we have to reduce the maximum operating frequency. Since the baud rate can be easily changed to 9600 baud without changing any code, it is very easy to adopt 12MHz internal oscillator. 
 
 In the source file XTALV: changed from 11.059200MHz to 12.000000MHz. So the system operates at 12MHz only instead of 24MHz.
+```
+	;
+XTALV:	DB	128+8		; DEFAULT CRYSTAL VALUE
+	DB	00H
+	DB	00H
+	DB	00H
+	DB	00H
+	DB	12H				; 12MHz from 11.059200MHz 
+	;
+```  
+and actual frequency is set to 12MHz by  
+```
+	orl	a,#004H			;  Set MASK_SYS_CK_SEL = 110B(24MHz)
+```
 
 Similarly the baud rate is reduced to 9600 and there is no code change. 
 
