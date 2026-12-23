@@ -38,7 +38,8 @@ P3.0/RX
 P3.1/TX
 ```
 
-<img width="622" height="679" alt="usb-ttl" src="https://github.com/user-attachments/assets/14538250-6559-4284-8444-a40ec3bc91c0" />
+<img width="3024" height="4032" alt="20261222_163804" src="https://github.com/user-attachments/assets/598c0c98-2587-465f-8928-36c7c0b7c5ff" />
+
 
 Select the 9600 baud and add 5ms character delay and 50ms line delay in Tera Term.  
 
