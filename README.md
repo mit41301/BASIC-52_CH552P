@@ -26,9 +26,11 @@ Similarly the baud rate is reduced to 9600 and there is no code change.
 
 The USB-TTL should be capable of 3.3V level since the CH552P operates with 3.3V power supply.
 
-<img width="970" height="728" alt="5960-04" src="https://github.com/user-attachments/assets/37b4bdff-6b1f-49ce-8b1e-54575d097e25" />
+<img width="3009" height="2257" alt="20261222_164000" src="https://github.com/user-attachments/assets/63fcc2d3-6d97-4f6b-9b68-a05cd097c2e8" />
 
 For programming under Windows 11 26H2, WCHISPTOOL is used. Select the chip CH552 from drop down menu. Load the HEX file. Press and HOLD the P3.6 button while powering up the board via USB Type-C connector and release it. Now we can download the HEX file into the FLASH.
+
+<img width="4032" height="3024" alt="20261222_163918" src="https://github.com/user-attachments/assets/f7a01acf-5cd0-4798-a23e-2aff7451e490" />
 
 After BASIC-52 programmed, connect the USB-TTL 5V to CH552P board 5V. GND to GND. Tx to Rx. Rx to Tx. Make sure the USB-TTL provides 3.3V logic level and NOT 5.0V. The jumper should be in 3.3V and not in 5V
 ```
@@ -39,6 +41,10 @@ P3.1/TX
 <img width="622" height="679" alt="usb-ttl" src="https://github.com/user-attachments/assets/14538250-6559-4284-8444-a40ec3bc91c0" />
 
 Select the 9600 baud and add 5ms character delay and 50ms line delay in Tera Term.  
+
+### Mandelbrot Set 12 MHz 3.3V 9600 baud
+
+<img width="838" height="905" alt="CH552P_Mandel_12MHz_9600_3V3" src="https://github.com/user-attachments/assets/61928024-e66b-4064-8d72-8b5546cf78a1" />
 
 ## I2C and SFR WR/RD  
 
