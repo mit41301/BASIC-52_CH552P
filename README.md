@@ -53,3 +53,36 @@ Select the 9600 baud and add 5ms character delay and 50ms line delay in Tera Ter
 SDA	bit	P1.6    ; I2C serial data line.
 SCL	bit	P1.5    ; I2C serial clock line.
 ```
+### AT COMMANDs
+
+If we want to change any of the parameter of the bluetooth module, we can easily change using AT commands.
+
+To ENTER into AT mode, we need the following.
+
+One USB-TTL module with 3.3V level and also provoides 5V VCC and GND. The Bluetooth module Tx and Rx signal pins are 3.3V and we should connect the USB-TTL with 3.3V capable or we need to use resistor divider to provide 3.3V level.  
+Connect the +5V, GND, Tx and Rx pins of USB-TTL to Bluetooth module. Set the baud rate to 38400. Press the button named "EN" or "AT" on the Bluetooth module while inserting the USB-TTL into the computer.  
+Initially the LED will blink fast and after entering into AT command mode the LED will blink once per every two seconds. 
+In the Tera Term set the Terminal with CR+LF for Transmit with local echo.  
+
+Set the CAPS LOCK on the Key board. All the commands should be in Capital.  
+
+```
+AT
+OK
+AT+NAME?
++NAME:BASIC-52
+OK
+AT+ADDR?
++ADDR:0021:11:020910
+OK
+AT+VERSION?
++VERSION:5.0-20220104
+OK
+AT+UART?
++UART:19200,1,0
+OK
+```
+Check the firmware Version. All the commands may not work with old firmware.
+
+
+
